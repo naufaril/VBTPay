@@ -76,7 +76,7 @@ Sistem pembayaran bulanan berbasis web untuk pengelolaan iuran air, kebersihan, 
 ### 1. Clone & Install Dependencies
 
 ```bash
-git clone https://github.com/username/vbtpay.git
+git clone https://github.com/naufaril/vbtpay.git
 cd vbtpay
 
 # Install PHP dependencies
